@@ -3,7 +3,7 @@
 One look for all of Shubham's personal sites: warm black, a gold-yellow accent, Inter, and smooth motion.
 Taken from the Gaffer app. This repo is the single source Claude Code reads and checks against when building a new site.
 
-- **Live guide:** https://sbanthia92.github.io/Style-guide/
+- **Live guide:** https://shubhambanthia.com/Style-guide/
 - **CSS (jsDelivr):** https://cdn.jsdelivr.net/gh/sbanthia92/Style-guide@main/ui.css
 
 ## Prompt for new sites
