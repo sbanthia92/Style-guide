@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Style guide · Shubham</title>
+  <meta name="description" content="One look for all of Shubham's sites: warm black, gold accent, Inter, smooth motion.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="ui.css">
+  <style>
+    /* Page-only layout. Uses tokens only. */
+    .swatch { display: flex; flex-direction: column; gap: var(--s2); }
+    .swatch .chip { height: 72px; border-radius: var(--r); border: 1px solid var(--line-strong); }
+    .swatch code { color: var(--muted); overflow-wrap: anywhere; }
+    .swatches { display: grid; gap: var(--s4); grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+    .space-row { display: flex; align-items: center; gap: var(--s4); }
+    .space-row .bar { height: 12px; background: var(--accent); border-radius: var(--r-sm); }
+    .space-row code { width: 120px; flex: none; color: var(--muted); }
+    .radius-box { width: 96px; height: 64px; background: var(--surface-2); border: 1px solid var(--line-strong); }
+    .section-head { margin-bottom: var(--s6); }
+    .section-head p { color: var(--muted); max-width: 60ch; }
+    section + section { border-top: 1px solid var(--line); }
+    .hero { padding: var(--s8) 0 var(--s7); }
+    .hero .lead { max-width: 52ch; }
+    .sample { border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; background: var(--bg); }
+    .sample .container { padding-left: var(--s6); padding-right: var(--s6); }
+    .copy-wrap { position: relative; }
+    .copy-wrap .btn { position: absolute; top: var(--s3); right: var(--s3); }
+    .type-row { display: grid; grid-template-columns: 140px 1fr; gap: var(--s4); align-items: baseline; padding: var(--s4) 0; border-bottom: 1px solid var(--line); }
+    .type-row:last-child { border-bottom: 0; }
+    @media (max-width: 600px) {
+      .type-row { grid-template-columns: 1fr; gap: var(--s1); }
+      .sample .container { padding-left: var(--s4); padding-right: var(--s4); }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">Style guide</a>
+      <div class="nav-links">
+        <a href="#colors">Colors</a>
+        <a href="#type">Type</a>
+        <a href="#spacing">Spacing</a>
+        <a href="#motion">Motion</a>
+        <a href="#components">Components</a>
+        <a href="#tokens">Tokens</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+
+    <!-- Sample site hero -->
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">Sample site</p>
+        <div class="sample reveal">
+          <nav class="nav" style="position: static">
+            <div class="container nav-inner">
+              <a class="brand" href="#top">Gaffer</a>
+              <div class="nav-links">
+                <a href="#top">Work</a>
+                <a href="#top">Writing</a>
+                <a href="#top">About</a>
+              </div>
+            </div>
+          </nav>
+          <div class="container hero">
+            <span class="tag gold">New · v2</span>
+            <h1 style="margin-top: var(--s4)">Build calm, fast sites that feel like one family.</h1>
+            <p class="lead">Warm black, one gold accent, Inter, and motion that stays out of the way.</p>
+            <div class="row" style="margin-bottom: var(--s6)">
+              <a class="btn btn-primary" href="#tokens">Get the tokens</a>
+              <a class="btn btn-secondary" href="#components">See components</a>
+            </div>
+            <pre><code>&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/sbanthia92/Style-guide@main/ui.css"&gt;</code></pre>
+            <div class="grid" style="margin-top: var(--s5)">
+              <div class="card hover">
+                <h3>One accent</h3>
+                <p class="muted">Gold is the only color that shouts. Everything else is warm gray.</p>
+              </div>
+              <div class="card hover">
+                <h3>Plain CSS</h3>
+                <p class="muted">One file, no build step, no framework. Link it and go.</p>
+              </div>
+              <div class="card hover">
+                <h3>Checked</h3>
+                <p class="muted">A tiny script flags stray colors, fonts and radii before you ship.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Colors -->
+    <section class="section" id="colors">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Colors</h2>
+          <p>Dark only. One accent. Use the token, never the hex.</p>
+        </div>
+        <div class="swatches reveal">
+          <div class="swatch"><div class="chip" style="background: var(--bg)"></div><strong>--bg</strong><code>#121110</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--surface)"></div><strong>--surface</strong><code>#1e1c1a</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--surface-2)"></div><strong>--surface-2</strong><code>#272422</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--line)"></div><strong>--line</strong><code>#272422</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--line-strong)"></div><strong>--line-strong</strong><code>#3b3632</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--ink)"></div><strong>--ink</strong><code>#efebe6</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--muted)"></div><strong>--muted</strong><code>#a29b92</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--accent)"></div><strong>--accent</strong><code>#e0b84a</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--accent-ink)"></div><strong>--accent-ink</strong><code>#121110</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--accent-dim)"></div><strong>--accent-dim</strong><code>rgba(224,184,74,.14)</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--ok)"></div><strong>--ok</strong><code>#6cc08b</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--bad)"></div><strong>--bad</strong><code>#f0735c</code></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Type -->
+    <section class="section" id="type">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Type</h2>
+          <p>Inter for everything, JetBrains Mono for code. Headings are tight (-.02em).</p>
+        </div>
+        <div class="reveal">
+          <div class="type-row"><code class="small">Title · 32–48 / 700</code><div class="title">The quick brown fox</div></div>
+          <div class="type-row"><code class="small">Heading · 28 / 650</code><div class="heading">The quick brown fox</div></div>
+          <div class="type-row"><code class="small">Body · 16 / 1.6</code><p style="margin: 0">Good design is as little design as possible. Keep text short, plain and easy to scan.</p></div>
+          <div class="type-row"><code class="small">Small · 13</code><div class="small muted">Updated 2 days ago · 4 min read</div></div>
+          <div class="type-row"><code class="small">Code · 14 mono</code><div><code>const accent = "var(--accent)";</code></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spacing and shape -->
+    <section class="section" id="spacing">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Spacing and shape</h2>
+          <p>An 8-point-ish scale and three radii. Nothing in between.</p>
+        </div>
+        <div class="grid reveal">
+          <div class="stack">
+            <div class="space-row"><code>--s1 · 4px</code><div class="bar" style="width: var(--s1)"></div></div>
+            <div class="space-row"><code>--s2 · 8px</code><div class="bar" style="width: var(--s2)"></div></div>
+            <div class="space-row"><code>--s3 · 12px</code><div class="bar" style="width: var(--s3)"></div></div>
+            <div class="space-row"><code>--s4 · 16px</code><div class="bar" style="width: var(--s4)"></div></div>
+            <div class="space-row"><code>--s5 · 24px</code><div class="bar" style="width: var(--s5)"></div></div>
+            <div class="space-row"><code>--s6 · 32px</code><div class="bar" style="width: var(--s6)"></div></div>
+            <div class="space-row"><code>--s7 · 48px</code><div class="bar" style="width: var(--s7)"></div></div>
+            <div class="space-row"><code>--s8 · 64px</code><div class="bar" style="width: var(--s8)"></div></div>
+          </div>
+          <div class="row" style="align-items: flex-start; gap: var(--s5)">
+            <div class="stack"><div class="radius-box" style="border-radius: var(--r-sm)"></div><code class="small">--r-sm · 8px</code></div>
+            <div class="stack"><div class="radius-box" style="border-radius: var(--r)"></div><code class="small">--r · 10px</code></div>
+            <div class="stack"><div class="radius-box" style="border-radius: var(--r-lg)"></div><code class="small">--r-lg · 14px</code></div>
+            <div class="stack"><div class="radius-box" style="border-radius: var(--r); box-shadow: var(--shadow)"></div><code class="small">--shadow</code></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Motion -->
+    <section class="section" id="motion">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Motion</h2>
+          <p>One curve (<code>--ease</code>), two speeds (<code>--fast</code> .15s, <code>--slow</code> .5s). All of it turns off under reduced motion.</p>
+        </div>
+        <div class="grid reveal">
+          <div class="card hover">
+            <h3>Hover lift</h3>
+            <p class="muted">Hover me. I rise 3px and pick up the shadow.</p>
+            <code class="small">.card.hover</code>
+          </div>
+          <div class="card">
+            <h3>Shimmer</h3>
+            <div class="stack" style="margin-bottom: var(--s4)">
+              <span class="skel" style="width: 60%"></span>
+              <span class="skel"></span>
+              <span class="skel" style="width: 80%"></span>
+            </div>
+            <code class="small">.skel</code>
+          </div>
+          <div class="card">
+            <h3>Expand</h3>
+            <details>
+              <summary>What is this?</summary>
+              <p>A plain details/summary. The plus turns into an x.</p>
+            </details>
+            <details>
+              <summary>Press a button</summary>
+              <p><button class="btn btn-primary" type="button">Press me</button></p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Components -->
+    <section class="section" id="components">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Components</h2>
+          <p>Use these as they are. Add classes, not new styles.</p>
+        </div>
+
+        <div class="stack">
+          <div class="card reveal">
+            <h3>Buttons</h3>
+            <div class="row">
+              <button class="btn btn-primary" type="button">Primary</button>
+              <button class="btn btn-secondary" type="button">Secondary</button>
+              <button class="btn btn-ghost" type="button">Ghost</button>
+              <button class="btn btn-primary" type="button" disabled>Disabled</button>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3>Tags</h3>
+            <div class="row">
+              <span class="tag">Default</span>
+              <span class="tag gold">Gold</span>
+              <span class="tag ok">Live</span>
+              <span class="tag bad">Down</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3>Notes</h3>
+            <div class="stack">
+              <div class="note"><p><strong>Note.</strong> Tokens live in ui.css. Link it, don't fork it.</p></div>
+              <div class="note warn"><p><strong>Careful.</strong> New colors, fonts or radii fail the check script.</p></div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3>Form</h3>
+            <form class="stack" onsubmit="return false">
+              <div>
+                <label for="f-name">Name</label>
+                <input class="field" id="f-name" type="text" placeholder="Ada Lovelace">
+              </div>
+              <div>
+                <label for="f-email">Email</label>
+                <input class="field" id="f-email" type="email" placeholder="ada@example.com">
+                <p class="hint">We never share it.</p>
+              </div>
+              <div>
+                <label for="f-msg">Message</label>
+                <textarea class="field" id="f-msg" placeholder="Say hi"></textarea>
+              </div>
+              <div class="row">
+                <button class="btn btn-primary" type="submit">Send</button>
+                <button class="btn btn-ghost" type="reset">Clear</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card reveal">
+            <h3>Table</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Page</th><th>Type</th><th class="num">Visits</th><th class="num">Avg time</th><th class="num">Bounce</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Home</td><td>Landing</td><td class="num">12,480</td><td class="num">1:42</td><td class="num">38.2%</td></tr>
+                  <tr><td>Writing</td><td>Blog</td><td class="num">4,215</td><td class="num">3:05</td><td class="num">21.7%</td></tr>
+                  <tr><td>About</td><td>Static</td><td class="num">982</td><td class="num">0:58</td><td class="num">44.0%</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3>Tabs + code</h3>
+            <div class="tabs" role="tablist">
+              <button role="tab" aria-selected="true" aria-controls="t-html" id="tab-html">HTML</button>
+              <button role="tab" aria-selected="false" aria-controls="t-css" id="tab-css" tabindex="-1">CSS</button>
+              <button role="tab" aria-selected="false" aria-controls="t-js" id="tab-js" tabindex="-1">JS</button>
+            </div>
+            <div role="tabpanel" id="t-html" aria-labelledby="tab-html">
+<pre><code>&lt;a class="btn btn-primary" href="/start"&gt;Start&lt;/a&gt;
+&lt;div class="card hover reveal"&gt;...&lt;/div&gt;</code></pre>
+            </div>
+            <div role="tabpanel" id="t-css" aria-labelledby="tab-css" hidden>
+<pre><code>.thing {
+  background: var(--surface);
+  border-radius: var(--r);
+  padding: var(--s5);
+}</code></pre>
+            </div>
+            <div role="tabpanel" id="t-js" aria-labelledby="tab-js" hidden>
+<pre><code>&lt;script src="https://cdn.jsdelivr.net/gh/sbanthia92/Style-guide@main/reveal.js" defer&gt;&lt;/script&gt;</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tokens -->
+    <section class="section" id="tokens">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Tokens</h2>
+          <p>The whole set. It already ships in ui.css, so you rarely need to copy it.</p>
+        </div>
+        <div class="copy-wrap reveal">
+          <button class="btn btn-secondary" type="button" id="copy">Copy</button>
+<pre id="token-css"><code>:root {
+  color-scheme: dark;
+
+  --bg: #121110;
+  --surface: #1e1c1a;
+  --surface-2: #272422;
+  --line: #272422;
+  --line-strong: #3b3632;
+  --ink: #efebe6;
+  --muted: #a29b92;
+  --accent: #e0b84a;
+  --accent-ink: #121110;
+  --accent-dim: rgba(224,184,74,.14);
+  --ok: #6cc08b;
+  --bad: #f0735c;
+
+  --r-sm: 8px;
+  --r: 10px;
+  --r-lg: 14px;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --s8: 64px;
+
+  --font: "Inter", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --ease: cubic-bezier(.2,.7,.2,1);
+  --fast: .15s;
+  --slow: .5s;
+
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.25);
+}</code></pre>
+        </div>
+        <p class="small muted" style="margin-top: var(--s5)">Source: <a href="https://github.com/sbanthia92/Style-guide">github.com/sbanthia92/Style-guide</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="reveal.js"></script>
+  <script>
+    // Tabs
+    document.querySelectorAll('[role="tablist"]').forEach(list => {
+      const tabs = [...list.querySelectorAll('[role="tab"]')];
+      const select = tab => tabs.forEach(t => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', on);
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+      tabs.forEach((t, i) => {
+        t.addEventListener('click', () => select(t));
+        t.addEventListener('keydown', e => {
+          const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; select(n); n.focus(); }
+        });
+      });
+    });
+
+    // Copy tokens
+    const copyBtn = document.getElementById('copy');
+    copyBtn.addEventListener('click', async () => {
+      const text = document.getElementById('token-css').innerText;
+      try { await navigator.clipboard.writeText(text); copyBtn.textContent = 'Copied'; }
+      catch { copyBtn.textContent = 'Press Ctrl+C'; getSelection().selectAllChildren(document.getElementById('token-css')); }
+      setTimeout(() => copyBtn.textContent = 'Copy', 1600);
+    });
+  </script>
+</body>
+</html>
