@@ -4,7 +4,7 @@ This repo is the single source of truth for how Shubham's sites look:
 warm black, one gold accent, Inter, smooth and subtle motion. Dark only.
 When you build or change a site, follow these rules and run the check before you finish.
 
-Live guide: https://sbanthia92.github.io/Style-guide/
+Live guide: https://shubhambanthia.com/Style-guide/
 
 ## 1. Link the CSS
 
