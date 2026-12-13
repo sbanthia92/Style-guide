@@ -16,6 +16,10 @@ const COLORS = new Set([
   '#121110', '#1e1c1a', '#272422', '#3b3632', '#efebe6', '#a29b92',
   '#e0b84a', '#6cc08b', '#f0735c',
   'rgba(224,184,74,.14)', 'rgba(0,0,0,.4)', 'rgba(0,0,0,.25)',
+  // light theme
+  '#f7f4ef', '#ffffff', '#efebe5', '#e6e1da', '#d3ccc2', '#1c1a18', '#6b645c',
+  '#a8811a', '#2f8a52', '#c8432b',
+  'rgba(168,129,26,.12)', 'rgba(0,0,0,.06)', 'rgba(0,0,0,.08)',
 ].map(normColor));
 
 // Font families from --font and --mono, plus CSS keywords.

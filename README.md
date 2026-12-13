@@ -14,8 +14,9 @@ Taken from the Gaffer app. This repo is the single source Claude Code reads and 
 
 | File | What it is |
 | --- | --- |
-| `ui.css` | Tokens and components. Plain CSS, dark only, no build step. |
+| `ui.css` | Tokens and components. Plain CSS, dark by default with an optional light theme, no build step. |
 | `reveal.js` | Optional. Fades `.reveal` elements up on scroll. |
+| `theme.js` | Optional. Dark / light toggle; remembers the choice. |
 | `index.html` | The style guide page (built only from `ui.css` + `reveal.js`). |
 | `CLAUDE.md` | Rules for an AI building a site with this guide. |
 | `scripts/check.mjs` | Flags colors, fonts and radii not in the guide. |
@@ -37,5 +38,5 @@ Prints `file:line` and the bad value. Exits 1 on any finding, 0 if clean. Needs 
 
 ## Changing tokens
 
-Change them in `ui.css`, update the allowed lists in `scripts/check.mjs` and the token block in `index.html`, then push.
+Change them in `ui.css` (both the dark `:root` block and the light `:root[data-theme="light"]` block), update the allowed lists in `scripts/check.mjs` and the token block in `index.html`, then push.
 Every site that links the jsDelivr URL picks it up (jsDelivr caches `@main` for up to a day).

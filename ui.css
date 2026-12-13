@@ -1,6 +1,7 @@
 /*
   ui.css — shared look for Shubham's sites.
-  Warm black, one gold accent, Inter, smooth motion. Dark only. No build step.
+  Warm black, one gold accent, Inter, smooth motion. Dark by default, with an
+  optional warm light theme (data-theme="light" on <html>, see theme.js). No build step.
   Source: github.com/sbanthia92/Style-guide — do not edit tokens per-site.
 */
 
@@ -42,6 +43,26 @@
   --slow: .5s;
 
   --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.25);
+}
+
+/* Light theme: same idea in daylight. Opt-in with <html data-theme="light"> (theme.js sets it). */
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #f7f4ef;
+  --surface: #ffffff;
+  --surface-2: #efebe5;
+  --line: #e6e1da;
+  --line-strong: #d3ccc2;
+  --ink: #1c1a18;
+  --muted: #6b645c;
+  --accent: #a8811a;
+  --accent-ink: #ffffff;
+  --accent-dim: rgba(168,129,26,.12);
+  --ok: #2f8a52;
+  --bad: #c8432b;
+
+  --shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.08);
 }
 
 /* ---------- Base ---------- */
@@ -270,6 +291,28 @@ tbody tr:hover { background: var(--surface); }
 .nav-links { display: flex; gap: var(--s1); flex-wrap: wrap; }
 .nav-links a { color: var(--muted); padding: var(--s2) var(--s3); border-radius: var(--r-sm); font-size: 15px; transition: color var(--fast) var(--ease), background-color var(--fast) var(--ease); }
 .nav-links a:hover { color: var(--ink); background: var(--surface); text-decoration: none; }
+
+/* ---------- Theme toggle ---------- */
+/* <button class="theme-toggle" data-theme-toggle aria-label="Switch theme"> with a .sun and a .moon svg inside. */
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  transition: color var(--fast) var(--ease), background-color var(--fast) var(--ease);
+}
+.theme-toggle:hover { color: var(--ink); background: var(--surface); }
+.theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.theme-toggle svg { width: 18px; height: 18px; }
+.theme-toggle .moon { display: none; }
+:root[data-theme="light"] .theme-toggle .sun { display: none; }
+:root[data-theme="light"] .theme-toggle .moon { display: block; }
 
 /* ---------- Accordion ---------- */
 details {
