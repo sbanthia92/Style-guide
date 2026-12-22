@@ -1,7 +1,7 @@
 /*
   ui.css — shared look for Shubham's sites.
-  Warm black, one gold accent, Inter, smooth motion. Dark by default, with an
-  optional warm light theme (data-theme="light" on <html>, see theme.js). No build step.
+  Navy, one orange accent, Space Grotesk, smooth motion. Dark by default, with an
+  optional light theme (data-theme="light" on <html>, see theme.js). No build step.
   Source: github.com/sbanthia92/Style-guide — do not edit tokens per-site.
 */
 
@@ -9,21 +9,21 @@
 :root {
   color-scheme: dark;
 
-  --bg: #121110;
-  --surface: #1e1c1a;
-  --surface-2: #272422;
-  --line: #272422;
-  --line-strong: #3b3632;
-  --ink: #efebe6;
-  --muted: #a29b92;
-  --accent: #e0b84a;
-  --accent-ink: #121110;
-  --accent-dim: rgba(224,184,74,.14);
+  --bg: #0b1530;
+  --surface: #14224a;
+  --surface-2: #101c3d;
+  --line: #22305a;
+  --line-strong: #2b3b5e;
+  --ink: #f2f4f8;
+  --muted: #9aa6bf;
+  --accent: #ff8a3d;
+  --accent-ink: #0b1530;
+  --accent-dim: rgba(255,138,61,.12);
   --ok: #6cc08b;
   --bad: #f0735c;
 
   --r-sm: 8px;
-  --r: 10px;
+  --r: 14px;
   --r-lg: 14px;
 
   --s1: 4px;
@@ -35,7 +35,7 @@
   --s7: 48px;
   --s8: 64px;
 
-  --font: "Inter", system-ui, sans-serif;
+  --font: "Space Grotesk", system-ui, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
 
   --ease: cubic-bezier(.2,.7,.2,1);
@@ -49,16 +49,16 @@
 :root[data-theme="light"] {
   color-scheme: light;
 
-  --bg: #f7f4ef;
+  --bg: #f4f6fb;
   --surface: #ffffff;
-  --surface-2: #efebe5;
-  --line: #e6e1da;
-  --line-strong: #d3ccc2;
-  --ink: #1c1a18;
-  --muted: #6b645c;
-  --accent: #a8811a;
+  --surface-2: #e8ecf5;
+  --line: #dde3ef;
+  --line-strong: #c5cedf;
+  --ink: #0b1530;
+  --muted: #55617d;
+  --accent: #b84e00;
   --accent-ink: #ffffff;
-  --accent-dim: rgba(168,129,26,.12);
+  --accent-dim: rgba(184,78,0,.12);
   --ok: #2f8a52;
   --bad: #c8432b;
 
