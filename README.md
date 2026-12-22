@@ -1,6 +1,6 @@
 # Style guide
 
-One look for all of Shubham's personal sites: navy, an orange accent, Space Grotesk, and smooth motion.
+One look for all of Shubham's personal sites: black, an orange accent, Space Grotesk, and smooth motion.
 Taken from the Five-a-Side Link game. This repo is the single source Claude Code reads and checks against when building a new site.
 
 - **Live guide:** https://shubhambanthia.com/Style-guide/
