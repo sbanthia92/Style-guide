@@ -13,13 +13,13 @@ const SKIP_DIRS = new Set(['node_modules', '.git', 'dist', 'build', '.next', '.a
 
 // Colors from the tokens (normalized).
 const COLORS = new Set([
-  '#0b1530', '#14224a', '#101c3d', '#22305a', '#2b3b5e', '#f2f4f8', '#9aa6bf',
+  '#0a0a0a', '#161616', '#101010', '#262626', '#3a3a3a', '#f5f5f5', '#a3a3a3',
   '#ff8a3d', '#6cc08b', '#f0735c',
   'rgba(255,138,61,.12)', 'rgba(0,0,0,.4)', 'rgba(0,0,0,.25)',
   // light theme
-  '#f4f6fb', '#ffffff', '#e8ecf5', '#dde3ef', '#c5cedf', '#55617d',
-  '#b84e00', '#2f8a52', '#c8432b',
-  'rgba(184,78,0,.12)', 'rgba(0,0,0,.06)', 'rgba(0,0,0,.08)',
+  '#ffffff', '#f7f7f7', '#e5e5e5', '#cfcfcf', '#5c5c5c',
+  '#111111', '#bd4f00', '#2f8a52', '#c8432b',
+  'rgba(189,79,0,.12)', 'rgba(0,0,0,.06)', 'rgba(0,0,0,.08)',
 ].map(normColor));
 
 // Font families from --font and --mono, plus CSS keywords.

@@ -1,6 +1,6 @@
 /*
   ui.css — shared look for Shubham's sites.
-  Navy, one orange accent, Space Grotesk, smooth motion. Dark by default, with an
+  Black, one orange accent, Space Grotesk, smooth motion. Dark by default, with an
   optional light theme (data-theme="light" on <html>, see theme.js). No build step.
   Source: github.com/sbanthia92/Style-guide — do not edit tokens per-site.
 */
@@ -9,15 +9,15 @@
 :root {
   color-scheme: dark;
 
-  --bg: #0b1530;
-  --surface: #14224a;
-  --surface-2: #101c3d;
-  --line: #22305a;
-  --line-strong: #2b3b5e;
-  --ink: #f2f4f8;
-  --muted: #9aa6bf;
+  --bg: #0a0a0a;
+  --surface: #161616;
+  --surface-2: #101010;
+  --line: #262626;
+  --line-strong: #3a3a3a;
+  --ink: #f5f5f5;
+  --muted: #a3a3a3;
   --accent: #ff8a3d;
-  --accent-ink: #0b1530;
+  --accent-ink: #0a0a0a;
   --accent-dim: rgba(255,138,61,.12);
   --ok: #6cc08b;
   --bad: #f0735c;
@@ -49,16 +49,16 @@
 :root[data-theme="light"] {
   color-scheme: light;
 
-  --bg: #f4f6fb;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface-2: #e8ecf5;
-  --line: #dde3ef;
-  --line-strong: #c5cedf;
-  --ink: #0b1530;
-  --muted: #55617d;
-  --accent: #b84e00;
+  --surface-2: #f7f7f7;
+  --line: #e5e5e5;
+  --line-strong: #cfcfcf;
+  --ink: #111111;
+  --muted: #5c5c5c;
+  --accent: #bd4f00;
   --accent-ink: #ffffff;
-  --accent-dim: rgba(184,78,0,.12);
+  --accent-dim: rgba(189,79,0,.12);
   --ok: #2f8a52;
   --bad: #c8432b;
 

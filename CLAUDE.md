@@ -1,7 +1,7 @@
 # CLAUDE.md: building a site with this style guide
 
 This repo is the single source of truth for how Shubham's sites look:
-navy, one orange accent, Space Grotesk, smooth and subtle motion. Dark by default, with an optional light theme.
+black, one orange accent, Space Grotesk, smooth and subtle motion. Dark (black) by default, with an optional light (white) theme. No navy: only the Five-a-Side Link game keeps that.
 When you build or change a site, follow these rules and run the check before you finish.
 
 Live guide: https://shubhambanthia.com/Style-guide/
