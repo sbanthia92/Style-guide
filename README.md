@@ -1,7 +1,7 @@
 # Style guide
 
-One look for all of Shubham's personal sites: warm black, a gold-yellow accent, Inter, and smooth motion.
-Taken from the Gaffer app. This repo is the single source Claude Code reads and checks against when building a new site.
+One look for all of Shubham's personal sites: navy, an orange accent, Space Grotesk, and smooth motion.
+Taken from the Five-a-Side Link game. This repo is the single source Claude Code reads and checks against when building a new site.
 
 - **Live guide:** https://shubhambanthia.com/Style-guide/
 - **CSS (jsDelivr):** https://cdn.jsdelivr.net/gh/sbanthia92/Style-guide@main/ui.css
@@ -24,7 +24,7 @@ Taken from the Gaffer app. This repo is the single source Claude Code reads and 
 ## Use it
 
 ```html
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sbanthia92/Style-guide@main/ui.css">
 ```
 

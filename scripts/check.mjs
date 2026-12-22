@@ -13,23 +13,23 @@ const SKIP_DIRS = new Set(['node_modules', '.git', 'dist', 'build', '.next', '.a
 
 // Colors from the tokens (normalized).
 const COLORS = new Set([
-  '#121110', '#1e1c1a', '#272422', '#3b3632', '#efebe6', '#a29b92',
-  '#e0b84a', '#6cc08b', '#f0735c',
-  'rgba(224,184,74,.14)', 'rgba(0,0,0,.4)', 'rgba(0,0,0,.25)',
+  '#0b1530', '#14224a', '#101c3d', '#22305a', '#2b3b5e', '#f2f4f8', '#9aa6bf',
+  '#ff8a3d', '#6cc08b', '#f0735c',
+  'rgba(255,138,61,.12)', 'rgba(0,0,0,.4)', 'rgba(0,0,0,.25)',
   // light theme
-  '#f7f4ef', '#ffffff', '#efebe5', '#e6e1da', '#d3ccc2', '#1c1a18', '#6b645c',
-  '#a8811a', '#2f8a52', '#c8432b',
-  'rgba(168,129,26,.12)', 'rgba(0,0,0,.06)', 'rgba(0,0,0,.08)',
+  '#f4f6fb', '#ffffff', '#e8ecf5', '#dde3ef', '#c5cedf', '#55617d',
+  '#b84e00', '#2f8a52', '#c8432b',
+  'rgba(184,78,0,.12)', 'rgba(0,0,0,.06)', 'rgba(0,0,0,.08)',
 ].map(normColor));
 
 // Font families from --font and --mono, plus CSS keywords.
 const FONTS = new Set([
-  'inter', 'jetbrains mono', 'system-ui', 'sans-serif', 'ui-monospace', 'monospace',
+  'space grotesk', 'jetbrains mono', 'system-ui', 'sans-serif', 'ui-monospace', 'monospace',
   'inherit', 'initial', 'unset', 'revert', 'revert-layer',
 ]);
 
 // Radii from the tokens, plus zero, circle and keywords.
-const RADII = new Set(['8px', '10px', '14px', '0', '0px', '50%', 'inherit', 'initial', 'unset', 'revert']);
+const RADII = new Set(['8px', '14px', '0', '0px', '50%', 'inherit', 'initial', 'unset', 'revert']);
 
 function normColor(c) {
   c = c.toLowerCase().replace(/\s+/g, '');

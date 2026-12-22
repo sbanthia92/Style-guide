@@ -1,7 +1,7 @@
 # CLAUDE.md: building a site with this style guide
 
 This repo is the single source of truth for how Shubham's sites look:
-warm black, one gold accent, Inter, smooth and subtle motion. Dark by default, with an optional warm light theme.
+navy, one orange accent, Space Grotesk, smooth and subtle motion. Dark by default, with an optional light theme.
 When you build or change a site, follow these rules and run the check before you finish.
 
 Live guide: https://shubhambanthia.com/Style-guide/
@@ -13,7 +13,7 @@ Add this to every page's `<head>`, in this order:
 ```html
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sbanthia92/Style-guide@main/ui.css">
 ```
 
@@ -41,8 +41,8 @@ The light tokens live in `ui.css` under `:root[data-theme="light"]`. Use tokens 
 ## 2. Rules
 
 - Use only the tokens in `ui.css`: `var(--bg)`, `var(--accent)`, `var(--s4)`, `var(--r)`, and so on.
-- Use the components as they are: `.btn` (`.btn-primary`, `.btn-secondary`, `.btn-ghost`), `.card` (`.hover`), `.field`, `label`, `.hint`, `.tag` (`.gold`), `.note` (`.warn`), `pre`/`code`, `table` (`.num`), `.tabs`, `.nav`, `details`/`summary`, `.skel`, `.reveal`. Layout helpers: `.container`, `.section`, `.row`, `.stack`, `.grid`.
-- One accent. Gold (`--accent`) is the only loud color. Use it for the main action and small highlights, not big areas.
+- Use the components as they are: `.btn` (`.btn-primary`, `.btn-secondary`, `.btn-ghost`), `.card` (`.hover`), `.field`, `label`, `.hint`, `.tag` (`.gold` is the accent tag, now orange), `.note` (`.warn`), `pre`/`code`, `table` (`.num`), `.tabs`, `.nav`, `details`/`summary`, `.skel`, `.reveal`. Layout helpers: `.container`, `.section`, `.row`, `.stack`, `.grid`.
+- One accent. Orange (`--accent`) is the only loud color. Use it for the main action and small highlights, not big areas.
 - No new colors, fonts or radii. No hex or rgb values in site code: use the tokens.
 - No CSS frameworks (no Tailwind, Bootstrap, etc.) and no UI kits that bring their own look.
 - Dark is the default. A site may offer the light theme, only through `theme.js` and the `.theme-toggle` button (see below). Never make light the default, and never add other themes.
@@ -71,7 +71,7 @@ silence it by moving values somewhere it can't see.
 - `background: var(--surface); border-radius: var(--r); padding: var(--s5);`
 - `<a class="btn btn-primary">` for the one main action, `.btn-secondary` for the rest.
 - Use `.card.hover` for clickable cards and `.num` for number columns.
-- Keep pages calm: lots of `--bg`, a few `--surface` cards, gold used sparingly.
+- Keep pages calm: lots of `--bg`, a few `--surface` cards, orange used sparingly.
 - Use `color-mix(in srgb, var(--bg) 72%, transparent)` if you need a see-through token color.
 
 ## Don't

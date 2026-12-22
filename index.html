@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Style guide · Shubham</title>
-  <meta name="description" content="One look for all of Shubham's sites: warm black, gold accent, Inter, smooth motion.">
+  <meta name="description" content="One look for all of Shubham's sites: navy, orange accent, Space Grotesk, smooth motion.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="ui.css">
   <script src="theme.js"></script>
   <style>
@@ -78,9 +78,9 @@
             </div>
           </nav>
           <div class="container hero">
-            <span class="tag gold">New · v2</span>
+            <span class="tag gold">New · v3</span>
             <h1 style="margin-top: var(--s4)">Build calm, fast sites that feel like one family.</h1>
-            <p class="lead">Warm black, one gold accent, Inter, and motion that stays out of the way.</p>
+            <p class="lead">Navy, one orange accent, Space Grotesk, and motion that stays out of the way.</p>
             <div class="row" style="margin-bottom: var(--s6)">
               <a class="btn btn-primary" href="#tokens">Get the tokens</a>
               <a class="btn btn-secondary" href="#components">See components</a>
@@ -90,7 +90,7 @@
             <div class="grid" style="margin-top: var(--s5)">
               <div class="card hover">
                 <h3>One accent</h3>
-                <p class="muted">Gold is the only color that shouts. Everything else is warm gray.</p>
+                <p class="muted">Orange is the only color that shouts. Everything else is navy and cool gray.</p>
               </div>
               <div class="card hover">
                 <h3>Plain CSS</h3>
@@ -114,16 +114,16 @@
           <p>Dark by default, with an optional light theme. One accent. Use the token, never the hex.</p>
         </div>
         <div class="swatches reveal">
-          <div class="swatch"><div class="chip" style="background: var(--bg)"></div><strong>--bg</strong><code>#121110</code></div>
-          <div class="swatch"><div class="chip" style="background: var(--surface)"></div><strong>--surface</strong><code>#1e1c1a</code></div>
-          <div class="swatch"><div class="chip" style="background: var(--surface-2)"></div><strong>--surface-2</strong><code>#272422</code></div>
-          <div class="swatch"><div class="chip" style="background: var(--line)"></div><strong>--line</strong><code>#272422</code></div>
-          <div class="swatch"><div class="chip" style="background: var(--line-strong)"></div><strong>--line-strong</strong><code>#3b3632</code></div>
-          <div class="swatch"><div class="chip" style="background: var(--ink)"></div><strong>--ink</strong><code>#efebe6</code></div>
-          <div class="swatch"><div class="chip" style="background: var(--muted)"></div><strong>--muted</strong><code>#a29b92</code></div>
-          <div class="swatch"><div class="chip" style="background: var(--accent)"></div><strong>--accent</strong><code>#e0b84a</code></div>
-          <div class="swatch"><div class="chip" style="background: var(--accent-ink)"></div><strong>--accent-ink</strong><code>#121110</code></div>
-          <div class="swatch"><div class="chip" style="background: var(--accent-dim)"></div><strong>--accent-dim</strong><code>rgba(224,184,74,.14)</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--bg)"></div><strong>--bg</strong><code>#0b1530</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--surface)"></div><strong>--surface</strong><code>#14224a</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--surface-2)"></div><strong>--surface-2</strong><code>#101c3d</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--line)"></div><strong>--line</strong><code>#22305a</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--line-strong)"></div><strong>--line-strong</strong><code>#2b3b5e</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--ink)"></div><strong>--ink</strong><code>#f2f4f8</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--muted)"></div><strong>--muted</strong><code>#9aa6bf</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--accent)"></div><strong>--accent</strong><code>#ff8a3d</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--accent-ink)"></div><strong>--accent-ink</strong><code>#0b1530</code></div>
+          <div class="swatch"><div class="chip" style="background: var(--accent-dim)"></div><strong>--accent-dim</strong><code>rgba(255,138,61,.12)</code></div>
           <div class="swatch"><div class="chip" style="background: var(--ok)"></div><strong>--ok</strong><code>#6cc08b</code></div>
           <div class="swatch"><div class="chip" style="background: var(--bad)"></div><strong>--bad</strong><code>#f0735c</code></div>
         </div>
@@ -135,7 +135,7 @@
       <div class="container">
         <div class="section-head reveal">
           <h2>Type</h2>
-          <p>Inter for everything, JetBrains Mono for code. Headings are tight (-.02em).</p>
+          <p>Space Grotesk for everything, JetBrains Mono for code. Headings are tight (-.02em).</p>
         </div>
         <div class="reveal">
           <div class="type-row"><code class="small">Title · 32–48 / 700</code><div class="title">The quick brown fox</div></div>
@@ -167,7 +167,7 @@
           </div>
           <div class="row" style="align-items: flex-start; gap: var(--s5)">
             <div class="stack"><div class="radius-box" style="border-radius: var(--r-sm)"></div><code class="small">--r-sm · 8px</code></div>
-            <div class="stack"><div class="radius-box" style="border-radius: var(--r)"></div><code class="small">--r · 10px</code></div>
+            <div class="stack"><div class="radius-box" style="border-radius: var(--r)"></div><code class="small">--r · 14px</code></div>
             <div class="stack"><div class="radius-box" style="border-radius: var(--r-lg)"></div><code class="small">--r-lg · 14px</code></div>
             <div class="stack"><div class="radius-box" style="border-radius: var(--r); box-shadow: var(--shadow)"></div><code class="small">--shadow</code></div>
           </div>
@@ -235,7 +235,7 @@
             <h3>Tags</h3>
             <div class="row">
               <span class="tag">Default</span>
-              <span class="tag gold">Gold</span>
+              <span class="tag gold">Accent</span>
               <span class="tag ok">Live</span>
               <span class="tag bad">Down</span>
             </div>
@@ -326,21 +326,21 @@
 <pre id="token-css"><code>:root {
   color-scheme: dark;
 
-  --bg: #121110;
-  --surface: #1e1c1a;
-  --surface-2: #272422;
-  --line: #272422;
-  --line-strong: #3b3632;
-  --ink: #efebe6;
-  --muted: #a29b92;
-  --accent: #e0b84a;
-  --accent-ink: #121110;
-  --accent-dim: rgba(224,184,74,.14);
+  --bg: #0b1530;
+  --surface: #14224a;
+  --surface-2: #101c3d;
+  --line: #22305a;
+  --line-strong: #2b3b5e;
+  --ink: #f2f4f8;
+  --muted: #9aa6bf;
+  --accent: #ff8a3d;
+  --accent-ink: #0b1530;
+  --accent-dim: rgba(255,138,61,.12);
   --ok: #6cc08b;
   --bad: #f0735c;
 
   --r-sm: 8px;
-  --r: 10px;
+  --r: 14px;
   --r-lg: 14px;
 
   --s1: 4px;
@@ -352,7 +352,7 @@
   --s7: 48px;
   --s8: 64px;
 
-  --font: "Inter", system-ui, sans-serif;
+  --font: "Space Grotesk", system-ui, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
 
   --ease: cubic-bezier(.2,.7,.2,1);
@@ -366,16 +366,16 @@
 :root[data-theme="light"] {
   color-scheme: light;
 
-  --bg: #f7f4ef;
+  --bg: #f4f6fb;
   --surface: #ffffff;
-  --surface-2: #efebe5;
-  --line: #e6e1da;
-  --line-strong: #d3ccc2;
-  --ink: #1c1a18;
-  --muted: #6b645c;
-  --accent: #a8811a;
+  --surface-2: #e8ecf5;
+  --line: #dde3ef;
+  --line-strong: #c5cedf;
+  --ink: #0b1530;
+  --muted: #55617d;
+  --accent: #b84e00;
   --accent-ink: #ffffff;
-  --accent-dim: rgba(168,129,26,.12);
+  --accent-dim: rgba(184,78,0,.12);
   --ok: #2f8a52;
   --bad: #c8432b;
 
